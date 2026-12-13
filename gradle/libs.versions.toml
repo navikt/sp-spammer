@@ -1,12 +1,12 @@
 [versions]
 flyway = "13.13.0"
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 tbdLibs = "20261210.0930"
 
 [libraries]
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
-# Versjonene kommer fra jackson-BOM-ene som no.nav.sykepenger.kotlin-pluginen legger på
+# Versjonene kommer fra jackson-BOM-ene som no.nav.sykepenger.gradle-plugins.kotlin-pluginen legger på
 jackson-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 mockk = "io.mockk:mockk:1.14.13"
@@ -19,4 +19,4 @@ tbdLibs-retry = { module = "com.github.navikt.tbd-libs:retry", version.ref = "tb
 tbdLibs-personPseudoId = { module = "com.github.navikt.tbd-libs:person-pseudo-id", version.ref = "tbdLibs" }
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

@@ -1,8 +1,10 @@
 # Spammer
 
-![Bygg, test og deploy](https://github.com/navikt/helse-spammer/actions/workflows/main.yml/badge.svg)
+![Bygg, test og deploy](https://github.com/navikt/sp-spammer/actions/workflows/main.yml/badge.svg)
 
 Lytter etter hendelser på rapiden og lager meldinger til Slack når noe bør følges opp, eller når en annen app vil si fra om noe.
+
+Imaget heter `sp-spammer` som repoet, men Nais-applikasjonen heter av historiske grunner `spammer` og ikke `sp-spammer`.
 
 ## Hva appen gjør
 
